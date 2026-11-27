@@ -80,6 +80,14 @@ Gazebo 俯视图展示机器人绕过障碍物，RViz 同步显示地图与导�
 
 使用 Ubuntu 22.04、ROS 2 Humble 和 Gazebo Classic 11。当前仿真入口通过 `gazebo_ros` 启动 `gzserver` 和 `gzclient`。
 
+TurtleBot3、TurtleBot3 Messages、TurtleBot3 Simulations 和 DynamixelSDK 通过 Git 子模块固定到本项目使用的版本。首次克隆后，在项目根目录拉取子模块。
+
+```bash
+git submodule update --init --recursive
+```
+
+也可以在执行 `git clone` 时加上 `--recurse-submodules`，一次拉取项目和依赖。
+
 ### Nav2 巡逻
 
 1. 安装 ROS 2 Humble Desktop 后，在项目根目录安装仿真依赖。
