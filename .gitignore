@@ -1,0 +1,25 @@
+# ROS 2 / colcon
+/build/
+/install/
+/log/
+/src/pkg_my_navigation/build/
+/src/pkg_my_navigation/install/
+/src/pkg_my_navigation/log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+/.venv/
+/venv/
+
+# Gazebo and training outputs
+gazebo_env_*.log
+/checkpoints/
+/trajectories/
+/tensorboard/
+
+# OS metadata
+.DS_Store
+Thumbs.db

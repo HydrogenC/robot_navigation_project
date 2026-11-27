@@ -1,0 +1,10 @@
+string[] points
+
+---
+
+bool all_success
+
+---
+
+string point_arrived
+bool success
